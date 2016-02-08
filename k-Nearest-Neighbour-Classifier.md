@@ -1,0 +1,1 @@
+This page details the workings of the k-Nearest Neighbour (k-NN) classifier.
