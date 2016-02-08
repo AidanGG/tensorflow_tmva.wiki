@@ -5,7 +5,7 @@ TMVA technically has three different ANN implementations. However, since the fea
 The status of _MLP_ configuration options is shown below (C for completed, I for in-progress, U for unstarted, N for not-relevant-to-TensorFlow):
 
 Option|Status|File|Notes
----|:--:|---|---|
+---|:--:|:---:|---|
 `NCycles`|I|_session.py_|Should just be a for-loop on the train step
 `HiddenLayers`|I|_model.py_|Need to process strings, like `"N,N-1"`
 `NeuronType`|C|_model.py_
@@ -17,7 +17,7 @@ Option|Status|File|Notes
 `DecayRate`|U|_session.py_|Call the train step with lower `LearningRate`
 `TestRate`|U|_session.py_|Implement in the training for-loop
 `EpochMonitoring`|U||Need to go through I/O to write ROOT file
-`Sampling`|U||
+`Sampling`|U||Will write a data structure to batch automatically
 `SamplingEpoch`|U|
 `SamplingImportance`|U|
 `SamplingTraining`|U|
@@ -28,7 +28,7 @@ Option|Status|File|Notes
 `BatchSize`|N||Using TensorFlow's auto-differentiation
 `ConvergenceImprove`|U|_session.py_|Just need to ask for input
 `ConvergenceTests`|U|_session.py_|Implement in the training for-loop
-`UseRegulator`|U|
-`UpdateLimit`|U|
-`CalculateErrors`|U|
-`WeightRange`|U|
+`UseRegulator`|U|_?_|Need to revise the maths
+`UpdateLimit`|U|_?_
+`CalculateErrors`|U|_session.py_|Implement after training for-loop
+`WeightRange`|U|_?_|A data pre-processing task?
