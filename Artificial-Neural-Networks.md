@@ -7,27 +7,27 @@ The status of _MLP_ configuration options is shown below (C for completed, I for
 Option|Status|File|Notes
 ---|:--:|---|---|
 `NCycles`|I|_session.py_|Should just be a for-loop on the train step
-`HiddenLayers`|I|_model.py_|Need to process strings, ie `"N,N-1"`
+`HiddenLayers`|I|_model.py_|Need to process strings, like `"N,N-1"`
 `NeuronType`|C|_model.py_
 `RandomSeed`|N
 `EstimatorType`|C|_cost.py_
 `NeuronInputType`|C|_model.py_
 `TrainingMethod`|C|_training.py_|Only Back-Propagation (BP) is relevant
 `LearningRate`|I|_training.py_|Currently hard-coded
-`DecayRate`|U|
-`TestRate`|U|
-`EpochMonitoring`|U|
-`Sampling`|U|
+`DecayRate`|U|_session.py_|Call the train step with lower `LearningRate`
+`TestRate`|U|_session.py_|Implement in the training for-loop
+`EpochMonitoring`|U||Need to go through I/O to write ROOT file
+`Sampling`|U||
 `SamplingEpoch`|U|
 `SamplingImportance`|U|
 `SamplingTraining`|U|
 `SamplingTesting`|U|
-`ResetStep`|U|
-`Tau`|U|
-`BPMode`|U|
-`BatchSize`|U|
-`ConvergenceImprove`|U|
-`ConvergenceTests`|U|
+`ResetStep`|N||Not using BFGS
+`Tau`|N||Not using BFGS
+`BPMode`|N||Using TensorFlow's auto-differentiation
+`BatchSize`|N||Using TensorFlow's auto-differentiation
+`ConvergenceImprove`|U||Just need to ask for input
+`ConvergenceTests`|U||Implement in the training for-loop
 `UseRegulator`|U|
 `UpdateLimit`|U|
 `CalculateErrors`|U|
