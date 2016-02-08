@@ -26,8 +26,8 @@ Option|Status|File|Notes
 `Tau`|N||Not using BFGS
 `BPMode`|N||Using TensorFlow's auto-differentiation
 `BatchSize`|N||Using TensorFlow's auto-differentiation
-`ConvergenceImprove`|U||Just need to ask for input
-`ConvergenceTests`|U||Implement in the training for-loop
+`ConvergenceImprove`|U|_session.py_|Just need to ask for input
+`ConvergenceTests`|U|_session.py_|Implement in the training for-loop
 `UseRegulator`|U|
 `UpdateLimit`|U|
 `CalculateErrors`|U|
