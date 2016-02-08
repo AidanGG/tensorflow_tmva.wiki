@@ -13,5 +13,5 @@ Option|Status|File|Notes
 `Kernel`|C|`knn.py`
 `Trim`|C|`knn.py`|Would like to move to a pre-processing task.
 `UseKernel`|I|`knn.py`
-`UseWeight`|U||Unsure what this option doeso
+`UseWeight`|U||Unsure what this option does.
 `UseLDA`|U||TMVA experimental feature
