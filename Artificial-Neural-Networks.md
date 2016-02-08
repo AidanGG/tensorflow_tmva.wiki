@@ -2,6 +2,8 @@ This page details the workings of the Artificial Neural Networks (ANN) classifie
 
 TMVA technically has three different ANN implementations. However, since the features of _CFMlpANN_ and _TMlpANN_ are contained in _MLP_, focus has been placed on implementing _MLP_ correctly in TensorFlow. Our _MLP_ implementation is found in `classification/mlp/`.
 
+The implementation of the ANN is quite straightforward with TensorFlow, as the linear algebra involved with each layer lends itself well to matrices (rank 2 tensors).
+
 The status of _MLP_ configuration options is shown below (C for completed, I for in-progress, U for unstarted, N for not-relevant-to-TensorFlow):
 
 Option|Status|File|Notes
