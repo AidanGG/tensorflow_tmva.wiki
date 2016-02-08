@@ -31,7 +31,7 @@ Install rootpy and root_numpy:
 (env)$ pip install rootpy root_numpy
 ```
 ## Contributing
-Python code should be pep8 compliant with two space indentation and a maximum line length of 80.
+Python code should be pep8 compliant with four space indentation and a maximum line length of 80.
 
 We use the git branching model found [here](http://nvie.com/posts/a-successful-git-branching-model/).
 ## Relevant links
