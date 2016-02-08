@@ -12,6 +12,6 @@ Option|Status|File|Notes
 `SigmaFact`|C|`knn.py`
 `Kernel`|C|`knn.py`
 `Trim`|C|`knn.py`|Would like to move to a pre-processing task.
-`UseKernel`|
-`UseWeight`|
+`UseKernel`|I|`knn.py`
+`UseWeight`|U||Unsure what this option doeso
 `UseLDA`|U||TMVA experimental feature
