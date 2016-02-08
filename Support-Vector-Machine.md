@@ -1,0 +1,1 @@
+This page details the workings of the Support Vector Machine (SVM) classifier.
