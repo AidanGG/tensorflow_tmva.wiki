@@ -10,7 +10,7 @@ The status of _SVM_ configuration options is shown below (C for completed, I for
 
 Option|Status|File|Notes
 ---|:--:|:---:|---|
-`Gamma`|C|`svm.py`
+`Gamma`|I|`svm.py`|See above.
 `C`|C|`svm.py`
 `Tol`|N||Using TensorFlow's optimisers.
 `MaxIter`|N||Using TensorFlow's optimisers.
