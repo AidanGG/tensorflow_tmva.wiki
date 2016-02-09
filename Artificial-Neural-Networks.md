@@ -15,7 +15,7 @@ Option|Status|File|Notes
 `EstimatorType`|C|_cost.py_
 `NeuronInputType`|C|_model.py_
 `TrainingMethod`|C|_training.py_|Only Back-Propagation (BP) is relevant
-`LearningRate`|I|_training.py_|Currently hard-coded
+`LearningRate`|C|_training.py_|
 `DecayRate`|U|_session.py_|Call the train step with lower `LearningRate`
 `TestRate`|U|_session.py_|Implement in the training for-loop
 `EpochMonitoring`|U||Need to go through I/O to write ROOT file
