@@ -8,6 +8,8 @@ At this point, my best guess is just running a minimisation of
 
 From this, ![equation](https://latex.codecogs.com/gif.latex?%5Cinline%20%5Cbeta_i%3Dy_ia_i) so ![equation](https://latex.codecogs.com/gif.latex?%5Cinline%20w%3D%5Csum_%7Bi%3D1%7D%5E%7Bn%7Da_iy_ix_i%3D%5Csum_%7Bi%3D1%7D%5E%7Bn%7D%5Cbeta_ix_i).
 
+We then classify a test point by ![equation](https://latex.codecogs.com/gif.latex?%5Cinline%20f%28x%29%3Dsign%28w%5E%5Ctop%20x&plus;b%29).
+
 The status of _SVM_ configuration options is shown below (C for completed, I for in-progress, U for unstarted, N for not-relevant-to-TensorFlow):
 
 Option|Status|File|Notes
