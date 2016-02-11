@@ -1,0 +1,1 @@
+Since we only have tensors to work with on the TensorFlow side of things, and a decision tree is a binary tree structure, the problem becomes a matter of mapping binary trees to tensors.
