@@ -8,7 +8,7 @@ The status of _kNN_ configuration options is shown below (C for completed, I for
 
 Option|Status|File|Notes
 ---|:--:|:---:|---|
-`nkNN`|C|`knn.py`|Implemented in knn branch.
+`nkNN`|C|`knn.py`
 `BalanceDepth`|N
 `ScaleFrac`|C|`knn.py`|Would like to move to a pre-processing task.
 `SigmaFact`|C|`knn.py`
