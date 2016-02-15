@@ -48,3 +48,5 @@ Test Reading|x|y|z|t|Class
 2|x<sub>2</sub>|y<sub>2</sub>|z<sub>2</sub>|t<sub>2</sub>|0
 3|x<sub>3</sub>|y<sub>3</sub>|z<sub>3</sub>|t<sub>3</sub>|0.6
 4|x<sub>4</sub>|y<sub>4</sub>|z<sub>4</sub>|t<sub>4</sub>|0.7
+
+This extra class column can be appended to the array, converted to a TTree and written to a ROOT file.
