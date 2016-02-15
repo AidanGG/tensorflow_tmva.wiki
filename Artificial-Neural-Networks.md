@@ -18,8 +18,8 @@ Option|Status|File|Notes
 `LearningRate`|C|_training.py_|
 `DecayRate`|U|_session.py_|Call the train step with lower `LearningRate`
 `TestRate`|U|_session.py_|Implement in the training for-loop
-`EpochMonitoring`|U||Need to go through I/O to write ROOT file
-`Sampling`|U||Will write a data structure to batch automatically
+`EpochMonitoring`|I||Need to go through I/O to write ROOT file
+`Sampling`|I||Will write a data structure to batch automatically
 `SamplingEpoch`|U|
 `SamplingImportance`|U|
 `SamplingTraining`|U|
