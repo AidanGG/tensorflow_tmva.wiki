@@ -50,3 +50,5 @@ Test Reading|x|y|z|t|Class
 4|x<sub>4</sub>|y<sub>4</sub>|z<sub>4</sub>|t<sub>4</sub>|0.7
 
 This extra class column can be appended to the array, converted to a TTree and written to a ROOT file.
+
+Both the data array and label array are stored together in the DataSet class found in `preprocessing/data_set`, which has some additional functionality for keeping track of epochs trained and batching.
