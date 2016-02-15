@@ -5,3 +5,4 @@
   * [k-Nearest Neighbour Classifier](https://github.com/AidanGG/TensorFlow-to-TMVA-Adapter/wiki/k-Nearest-Neighbour-Classifier)
   * [Boosted Decision Trees](https://github.com/AidanGG/TensorFlow-to-TMVA-Adapter/wiki/Boosted-Decision-Trees)
 * [Input-Output](https://github.com/AidanGG/TensorFlow-to-TMVA-Adapter/wiki/Input-Output)
+  * [Main Data Structure](https://github.com/AidanGG/TensorFlow-to-TMVA-Adapter/wiki/Main-Data-Structure)
