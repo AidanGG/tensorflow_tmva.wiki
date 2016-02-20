@@ -28,7 +28,7 @@ Install binaries from [here](https://root.cern.ch/downloading-root) and set the 
 ### rootpy and root_numpy
 Install rootpy and root_numpy:
 ```bash
-(env)$ pip install rootpy root_numpy
+(env)$ pip install --upgrade rootpy root_numpy
 ```
 ## Contributing
 Python code should be pep8 compliant with four space indentation and a maximum line length of 79.
