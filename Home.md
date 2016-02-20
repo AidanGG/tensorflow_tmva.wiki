@@ -1,12 +1,12 @@
-The TensorFlow to TMVA Adapter aims to replicate the functionality of ROOT's TMVA Python API using TensorFlow. This gives us the opportunity to make use of TensorFlow's flexible architecture to run the statistical analysis typically reserved for TMVA, with minimal changes to existing code.
+tensorflow_tmva aims to replicate the functionality of ROOT's TMVA Python API using TensorFlow. This gives us the opportunity to make use of TensorFlow's flexible architecture to run the statistical analysis typically reserved for TMVA, with minimal changes to existing code.
 ## Installation
 Installation is best handled with a Linux (Ubuntu 14.04.4 LTS 64-bit) Virtualenv.
 ### Virtualenv
 Follow the instructions to build and install Virtualenv from source [here](https://virtualenv.pypa.io/en/latest/installation.html).
-### TensorFlow to TMVA Adapter
+### tensorflow_tmva
 Clone this repository and `cd` into it:
 ```bash
-$ git clone https://github.com/AidanGG/TensorFlow-to-TMVA-Adapter.git
+$ git clone https://github.com/AidanGG/tensorflow_tmva.git
 $ cd TensorFlow-to-TMVA-Adapter
 ```
 Create a Virtualenv:
