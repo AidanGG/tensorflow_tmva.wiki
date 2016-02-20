@@ -20,7 +20,11 @@ For non-linear SVMs, we minimise the following [cost](http://www.kyb.mpg.de/file
 
 where TMVA only implements the Gaussian kernel
 
-![](https://latex.codecogs.com/png.latex?K%28x_i%2C%20x_j%29%20%3D%20%5Cmathrm%7Be%7D%5E%7B-%20%5Cgamma%20%28x_i%20-%20x_j%29%5E2%7D).
+![](https://latex.codecogs.com/png.latex?K%28x_i%2C%20x_j%29%20%3D%20%5Cmathrm%7Be%7D%5E%7B-%20%5Cgamma%20%28x_i%20-%20x_j%29%5E2%7D)
+
+or the linear kernel, which is equivalent to linear SVM classification:
+
+![](https://latex.codecogs.com/png.latex?K%28x_i%2C%20x_j%29%20%3D%20x_i%20%5Ccdot%20x_j).
 
 From this,
 
