@@ -32,10 +32,10 @@ Install prerequisites and TensorFlow:
 ```
 ### ROOT
 Install binaries from [here](https://root.cern.ch/downloading-root) and set the necessary environment variables.
-### rootpy and root_numpy
-Install rootpy and root_numpy:
+### root_numpy
+Install root_numpy:
 ```bash
-(env)$ pip install --upgrade rootpy root_numpy
+(env)$ pip install --upgrade root_numpy
 ```
 ## Contributing
 Python code should be pep8 compliant with four space indentation and a maximum line length of 79.
