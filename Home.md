@@ -7,7 +7,7 @@ Follow the instructions to build and install Virtualenv from source [here](https
 Clone this repository and `cd` into it:
 ```bash
 $ git clone https://github.com/AidanGG/tensorflow_tmva.git
-$ cd TensorFlow-to-TMVA-Adapter
+$ cd tensorflow_tmva
 ```
 Create a Virtualenv:
 ```bash
@@ -17,11 +17,18 @@ and activate with:
 ```bash
 $ source env/bin/activate
 ```
+
+Add tensorflow_tmva to your env's PYTHONPATH:
+```
+cd tensorflow_tmva
+pwd >> ../env/lib/python2.7/site-packages/tensorflow_tmva.pth
+```
+
 ### TensorFlow
 Install prerequisites and TensorFlow:
 ```bash
 (env)$ sudo apt-get install python-dev
-(env)$ pip install --upgrade https://storage.googleapis.com/tensorflow/linux/cpu/tensorflow-0.7.0-py2-none-linux_x86_64.whl
+(env)$ pip install --upgrade https://storage.googleapis.com/tensorflow/linux/cpu/tensorflow-0.7.1-cp27-none-linux_x86_64.whl
 ```
 ### ROOT
 Install binaries from [here](https://root.cern.ch/downloading-root) and set the necessary environment variables.
