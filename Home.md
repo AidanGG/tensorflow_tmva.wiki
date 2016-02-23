@@ -44,6 +44,5 @@ We use the git branching model found [here](http://nvie.com/posts/a-successful-g
 ## Relevant links
 * [TensorFlow](http://www.tensorflow.org/)
 * [ROOT](https://root.cern.ch/)
-* [rootpy](http://www.rootpy.org/)
 * [root_numpy](https://rootpy.github.io/root_numpy/index.html)
 * [TMVA](http://tmva.sourceforge.net/)
