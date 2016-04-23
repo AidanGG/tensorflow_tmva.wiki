@@ -1,17 +1,15 @@
 tensorflow_tmva aims to replicate the functionality of ROOT's TMVA Python API using TensorFlow. This gives us the opportunity to make use of TensorFlow's flexible architecture to run the statistical analysis typically reserved for TMVA, with minimal changes to existing code.
 ## Installation
-Installation is best handled with a Linux (Ubuntu 14.04.4 LTS 64-bit) Virtualenv.
-### Virtualenv
-Follow the instructions to build and install Virtualenv from source [here](https://virtualenv.pypa.io/en/latest/installation.html).
+Installation is best handled with a Linux venv (Python 3.4 or later). Instructions are shown for Python 3.5. tensorflow_tmva is primarily developed for Arch Linux, but should work for most Linux distributions with the necessary dependencies.
 ### tensorflow_tmva
 Clone this repository and `cd` into it:
 ```bash
 $ git clone https://github.com/AidanGG/tensorflow_tmva.git
 $ cd tensorflow_tmva
 ```
-Create a Virtualenv:
+Create a venv:
 ```bash
-$ virtualenv env
+$ pyvenv env
 ```
 and activate with:
 ```bash
@@ -21,21 +19,19 @@ $ source env/bin/activate
 Add tensorflow_tmva to your env's PYTHONPATH:
 ```
 cd tensorflow_tmva
-pwd >> ../env/lib/python2.7/site-packages/tensorflow_tmva.pth
+pwd >> ../env/lib/python3.5/site-packages/tensorflow_tmva.pth
 ```
 
 ### TensorFlow
-Install prerequisites and TensorFlow:
-```bash
-(env)$ sudo apt-get install python-dev
-(env)$ pip install --upgrade https://storage.googleapis.com/tensorflow/linux/cpu/tensorflow-0.7.1-cp27-none-linux_x86_64.whl
-```
+If CUDA acceleration is required, install the [CUDA Toolkit](https://developer.nvidia.com/cuda-toolkit) and [CuDNN](https://developer.nvidia.com/cudnn) (requires registration).
+
+[Install](https://www.tensorflow.org/versions/r0.8/get_started/os_setup.html#virtualenv-installation) prerequisites and TensorFlow.
 ### ROOT
-Install binaries from [here](https://root.cern.ch/downloading-root) and set the necessary environment variables.
+Install binaries from [here](https://root.cern.ch/downloading-root) or [build](https://root.cern.ch/installing-root-source) it and set the necessary environment variables.
 ### root_numpy
 Install root_numpy:
 ```bash
-(env)$ pip install --upgrade root_numpy
+(env)$ pip install -U root_numpy
 ```
 ## Contributing
 Python code should be pep8 compliant with four space indentation and a maximum line length of 79.
