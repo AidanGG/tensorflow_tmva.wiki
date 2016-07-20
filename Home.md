@@ -25,7 +25,7 @@ pwd >> ../env/lib/python3.5/site-packages/tensorflow_tmva.pth
 ### TensorFlow
 If CUDA acceleration is required, install the [CUDA Toolkit](https://developer.nvidia.com/cuda-toolkit) and [CuDNN](https://developer.nvidia.com/cudnn) (requires registration).
 
-[Install](https://www.tensorflow.org/versions/r0.8/get_started/os_setup.html#virtualenv-installation) prerequisites and TensorFlow.
+[Install](https://www.tensorflow.org/versions/r0.9/get_started/os_setup.html#virtualenv-installation) prerequisites and TensorFlow.
 ### ROOT
 Install binaries from [here](https://root.cern.ch/downloading-root) or [build](https://root.cern.ch/installing-root-source) it and set the necessary environment variables.
 ### root_numpy
